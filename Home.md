@@ -15,10 +15,13 @@ https://github.com/simplecelery/stellar-stream
 https://github.com/simplecelery/zhibo
 
 ## 人人影视
-~~https://github.com/simplecelery/stellar-rrys~~
+https://github.com/simplecelery/stellar-rrys
 
 ## 电影天堂插件
 https://github.com/ninebird1/stellar_dytt
 
 ## 看电影插件
 https://github.com/xiaohu-xh/stellar-movie
+
+## 影片地址解析
+https://github.com/Garefield/webdecode
