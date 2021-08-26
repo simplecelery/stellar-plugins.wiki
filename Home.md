@@ -2,6 +2,12 @@
 
 here is a list of stellarplayer's plugins:
 
+## 80s 电影
+https://github.com/Garefield/stellar-80s
+
+## 遥控器
+https://github.com/stellarplayer/stellar-web-ctrl
+
 ## Nyaa 搜索
 https://github.com/stellarplayer/stellar-search-nyaa
 
