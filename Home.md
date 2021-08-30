@@ -2,6 +2,9 @@
 
 here is a list of stellarplayer's plugins:
 
+## 电影先生
+https://github.com/Garefield/stellar-dyxs
+
 ## 80s 电影
 https://github.com/Garefield/stellar-80s
 
