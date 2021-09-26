@@ -2,6 +2,10 @@
 
 here is a list of stellarplayer's plugins:
 
+## WebDAV
+https://github.com/Garefield/stellar-WebDAVClient
+https://github.com/ninebird1/stellar-webdav
+
 ## 电影先生
 https://github.com/Garefield/stellar-dyxs
 
